@@ -101,7 +101,7 @@ nav a:hover,nav a:focus-visible{color:#fff;text-decoration:underline;text-decora
 @media(max-width:700px){.figs .wrap{grid-template-columns:repeat(2,minmax(0,1fr))}}
 </style>
 <section class="figs band" aria-label="Highlights"><div class="wrap">
-  <div class="fig"><b>350<em>+</em></b><span>automated tests across two projects</span></div>
+  <div class="fig"><b>380<em>+</em></b><span>automated tests across three projects</span></div>
   <div class="fig"><b>3</b><span>live sites you can visit</span></div>
   <div class="fig"><b>4</b><span>internships and trainee roles</span></div>
   <div class="fig"><b>3</b><span>languages: Arabic, English, Turkish</span></div>
@@ -208,6 +208,12 @@ const P=[
   b:['Built the Web Push server in ASP.NET Core and PostgreSQL. It claims due reminders with row locking (SKIP LOCKED), so parallel senders never duplicate work.','Wrote 290+ automated tests (Vitest, Playwright, xUnit) and a CI pipeline covering the frontend, backend and Docker image.','Hosted on Render and Supabase.'],
   tags:['Next.js','TypeScript','ASP.NET Core','PostgreSQL','MediaPipe','Web Push','Docker'],
   links:[['Live demo','https://karamel-mauve.vercel.app',1],['Source',G+'karamel']]},
+ {t:'UAE E-Invoicing API: PINT AE generator',w:'Dec 2026',
+  d:'Validates invoice data and generates PINT AE (UBL 2.1) invoices and credit notes for the UAE’s Peppol-based e-invoicing framework, mandatory from 2027.',
+  b:['UAE VAT engine: standard rated (5%), zero rated, exempt and out of scope, with a breakdown per category.','TRN and emirate checks, credit-note references, and validation errors returned with rule codes.','Each invoice number can be issued only once per seller. 33 automated tests and a GitHub Actions CI pipeline.'],
+  flow:['Validate','Calculate VAT','Build PINT AE XML','Issue'],
+  tags:['ASP.NET Core (.NET 10)','C#','UBL 2.1 XML','xUnit'],
+  links:[['Source',G+'uae-einvoicing-api',1]]},
  {t:'Food Delivery Backend: REST API',w:'Nov 2026',
   d:'A REST API for ordering food, built to stay correct under retries and concurrent updates.',
   b:['JWT authentication, role and ownership authorization, login rate limiting and account lockout.','Idempotency keys against duplicate orders, and optimistic concurrency.','69 automated tests, with integration tests on real PostgreSQL, and a GitHub Actions CI pipeline.'],
